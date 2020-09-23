@@ -1,0 +1,18 @@
+Modules:
+
+
+• Customer profile module:   Here customer can view his orders and billing records. Anyone can view furniture details but to purchase furniture user need to be registered to the system by entering name, email-id, password etc
+
+•	Furniture module: In the furniture module customer can view all the furniture list with name, image, description etc.
+
+•	Furniture category module: The furniture records are divided in categories. The customer can filter category wise furniture.
+
+•	Furniture customization module: If customer needs any customization then they can share the ideas with any furniture design. Customer can order Beds, Tables, Sofas etc. under customized order. The price will vary for each and every customization.
+
+•	Billing module:  In the billing module customer can order for furniture. They can order multiple items together. After successful payment the system displays the order reports. The customer can make payment through VISA, Debit card, credit card, Cash on delivery, etc.
+
+•	Offer module: Here the admin can set discounts during festivals. The admin can provide promo code to increase the business.
+
+•	Contact module: In the contact module the customer can directly contact with suppliers. Customer can view replies in the mail or customer account.
+
+•	Report module: This module is for administrator where admin can view order details, sales details, etc. Admin can filter the records day wise, month wise, weekly and with customized date.
